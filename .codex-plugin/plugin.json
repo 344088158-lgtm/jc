@@ -1,0 +1,31 @@
+{
+  "name": "jc-color",
+  "version": "0.1.0",
+  "description": "Turn scenes, moods, and reference photos into clear poetic hand-drawn images with translucent color, shaped negative space, and lively organic rhythm.",
+  "keywords": [
+    "image-generation",
+    "illustration",
+    "colored-pencil",
+    "pastel",
+    "visual-style"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "JC Color",
+    "shortDescription": "Clear poetic hand-drawn imagery with translucent color",
+    "longDescription": "Generate or restyle scenes, landscapes, streets, interiors, people, animals, and reference photos in the JC Color visual language: cool luminous whites, translucent colored-pencil layers, simplified observed forms, active negative space, selective detail, and a lively organic rhythm.",
+    "category": "Creativity",
+    "capabilities": [
+      "Generate images",
+      "Restyle reference images"
+    ],
+    "defaultPrompt": [
+      "Use JC Color to illustrate a quiet summer evening by the sea.",
+      "Restyle this reference photo as a clear translucent hand-drawn scene.",
+      "Create a poetic JC Color image of two people walking through a reed field."
+    ],
+    "brandColor": "#AFCFC9",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}
