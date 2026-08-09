@@ -1,0 +1,15 @@
+interface:
+  display_name: JC-color-v0-1
+  short_description: Create clear hand-drawn scenes with lively organic rhythm
+  default_prompt: Use $jc-color-v0-1 to turn my idea or reference photo into a translucent
+    hand-drawn scene with observed forms, shaped negative space, and lively color
+    rhythm.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
